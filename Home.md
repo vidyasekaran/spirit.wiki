@@ -1,0 +1,12 @@
+Welcome to the spirit wiki!
+
+Having a preconceived idea that this will make me happy and wait for it to happen to mark you happy, so you project it out to the world am reaffirm am going to be ok if I get that job. But doing this you setup a condition if the world unfolds that way I will open to it ( meaning my mind and heart will be receptive) and you feel the joy and objects won’t give you joy. Also same thing which turned you on today turned it off yesterday so it it is not proper to think that something outside of you brings joy, but you setup something inside and feels if that happens I would be fine. 
+
+Same applies to closing ie you don’t want to see a snake and if you see a rope you close down. So remove everything that will close yourself , so this is a conditioning of the mind that we say mindset that turns you on and off. So that it where you got the list so dont have Any conditions to open or close, what you want or don’t want comes from your past experience so your past experience decides if an event occurs the way you wanted it opens and closes down if not. And that is where from we get our special list. 
+
+You are there and looking your mind , heart as your mind and heart are some of your learned experience. Do I want my past learnt experience to open and close me? 
+
+We want to be inspired, loved, happy and joyful but we indirect seek it from external events to happen such as if I get this job, if I saved x amount etc.
+If that events happen and if you feel dejected and unhappy u will not like that event happened. So it is not true that you wanted money,job etc but what you wanted is to feel good inside, loved and joyful and happy but these are inner things but you listed the wish list hoping it wi. Give you those inner state right? 
+
+I want to feel ok inside that’s really what I want, the outside is not what am about it just seems to in my experience that the outside changes how I feel inside and that’s what a wise person starts to realise that if certain people walk up to me say certain things in the right time and in the right way it turns me on and if a person at wrong time and say wrong things it turns me off. So i now taking the task of manipulating and controlling everybody who walks up to me 
