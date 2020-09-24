@@ -8,6 +8,16 @@ you brought that initial direct experience of the world into the realm of
 your thoughts. There it becomes integrated with your other thoughts, such
 as those making up your value system and historical experiences.
 
+For example, in some cases the mental voice talks for the
+same reason that a teakettle whistles. That is, there’s a buildup of energy
+inside that needs to be released. If you watch objectively, you will see
+that when there’s a buildup of nervous, fearful, or desire-based energies
+inside, the voice becomes extremely active. This is easy to see when you
+are angry with someone and you feel like telling them off. Just watch how
+many times the inner voice tells them off before you even see them.
+When energy builds up inside, you want to do something about it. That
+voice talks because you’re not okay inside, and talking releases energy.
+
 This inner world is an alternate environment that is under your control. The outside world, however, marches to its own laws. When the voice narrates the outside world to you, those houghts are now side by side, in parity, with all your other thoughts. All these thoughts intermix and actually influence your experience of the world around you. 
 
 What you end up experiencing is really a personal presentation of the world according to you, rather than the stark, unfiltered experience of what is really out there. This mental manipulation of the outer experience allows you to buffer reality as it comes in. For example, there are myriad things that you see at any given moment, yet you only narrate a few of them. The ones you discuss in your
