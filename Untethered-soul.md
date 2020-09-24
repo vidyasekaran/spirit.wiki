@@ -39,6 +39,27 @@ when your mind verbalizes, “It’s cold!” you can say, “We’re almost
 home, just a few more minutes.” Now you feel better. In the thought
 world there’s always something you can do to control the experience.
 
+You will come to see that the mind talks all the time because you
+gave it a job to do. You use it as a protection mechanism, a form of
+defense. Ultimately, it makes you feel more secure. As long as that’s
+what you want, you will be forced to constantly use your mind to buffer
+yourself from life, instead of living it. This world is unfolding and really
+has very little to do with you or your thoughts. It was here long before
+you came, and it will be here long after you leave. In the name of
+attempting to hold the world together, you’re really just trying to hold
+yourself together.
+
+True personal growth is about transcending the part of you that is not
+okay and needs protection. This is done by constantly remembering that
+you are the one inside that notices the voice talking. That is the way out.
+The one inside who is aware that you are always talking to yourself about
+yourself is always silent. It is a doorway to the depths of your being. To
+be aware that you are watching the voice talk is to stand on the threshold
+of a fantastic inner journey. If used properly, the same mental voice that
+has been a source of worry, distraction, and general neurosis can become
+the launching ground for true spiritual awakening. Come to know the one
+who watches the voice, and you will come to know one of the great
+mysteries of creation.
 
 
 
