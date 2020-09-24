@@ -1,0 +1,34 @@
+What you’ll see, if you study this carefully, is that the narration
+makes you feel more comfortable with the world around you. Like
+backseat driving, it makes you feel as though things are more in your
+control. You actually feel like you have some relationship with them. A
+tree is no longer just a tree in the world that has nothing to do with you; it
+is a tree that you saw, labeled, and judged. By verbalizing it mentally,
+you brought that initial direct experience of the world into the realm of
+your thoughts. There it becomes integrated with your other thoughts, such
+as those making up your value system and historical experiences.
+
+This inner world is an alternate environment that is under your control. The outside world, however, marches to its own laws. When the voice narrates the outside world to you, those houghts are now side by side, in parity, with all your other thoughts. All these thoughts intermix and actually influence your experience of the world around you. 
+
+What you end up experiencing is really a personal presentation of the world according to you, rather than the stark, unfiltered experience of what is really out there. This mental manipulation of the outer experience allows you to buffer reality as it comes in. For example, there are myriad things that you see at any given moment, yet you only narrate a few of them. The ones you discuss in your
+mind are the ones that matter to you. With this subtle form of preprocessing, you manage to control the experience of reality so that it all fits together inside your mind. 
+
+Your consciousness is actually experiencing your mental model of reality, not reality itself.
+
+You have to watch this very carefully because you do it all the time.
+You’re walking outside in the winter, you start to shiver, and the voice
+says,  “It’s cold!” Now how did that help you? You already knew it was
+cold. You’re the one who’s experiencing the cold. Why is it telling you
+this? You re-create the world within your mind because you can control
+your mind whereas you can’t control the world. That is why you mentally
+talk about it. If you can’t get the world the way you like it, you internally
+verbalize it, judge it, complain about it, and then decide what to do about
+it. This makes you feel more empowered. When your body experiences
+cold, there may be nothing you can do to affect the temperature. But
+when your mind verbalizes, “It’s cold!” you can say, “We’re almost
+home, just a few more minutes.” Now you feel better. In the thought
+world there’s always something you can do to control the experience.
+
+
+
+
