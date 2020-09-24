@@ -62,4 +62,25 @@ who watches the voice, and you will come to know one of the great
 mysteries of creation.
 
 
+2 your inner roommate
+
+Basically, you’re not alone in there. There are two distinct aspects of
+your inner being. The first is you, the awareness, the witness, the center
+of your willful intentions; and the other is that which you watch. The
+problem is, the part that you watch never shuts up. If you could get rid of
+that part, even for a moment, the peace and serenity would be the nicest
+vacation you’ve ever had.
+
+Imagine what it would be like if you didn’t have to bring this thing
+with you everywhere you go. Real spiritual growth is about getting out of
+this predicament. But first you have to realize that you’ve been locked in
+there with a maniac. In any situation or circumstance, your roommate
+could suddenly decide,“I don’t want to be here. I don’t want to do this. I
+don’t want to talk to this person.” You would immediately feel tense and ncomfortable. Your roommate can ruin anything you’re doing without a
+moment’s notice. It could ruin your wedding day, or even your wedding
+night! That part of you can ruin anything and everything, and it generally
+does.
+
+
+
 
